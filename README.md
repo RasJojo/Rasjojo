@@ -8,18 +8,14 @@
 
 <br/><br/>
 
-<img src="./assets/bio-card.svg" width="85%" alt="Présentation Jojo" />
-
-<br/><br/>
-
-<img src="./assets/kaguya-sama-love-is-war.gif" width="85%" alt="Ishigami chill" />
-
-<br/><br/>
-
 <a href="https://dpm.lol/jojorasa-1471">
   <img src="./assets/lol-card.svg" width="46%" alt="LoL Tracker" />
 </a>
 &nbsp;&nbsp;
 <img src="./assets/dev-card.svg" width="46%" alt="Dev Stats" />
+
+<br/><br/>
+
+<img src="./assets/kaguya-sama-love-is-war.gif" width="85%" alt="Ishigami chill" />
 
 </div>
