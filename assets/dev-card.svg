@@ -19,17 +19,17 @@
 
   <line x1="20" y1="54" x2="400" y2="54" stroke="#30363D" stroke-width="1"/>
 
-  <text x="24" y="84" fill="#94A3B8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13">
-    STACK PRINCIPALE
+  <text x="24" y="84" fill="#94A3B8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12">
+    LANGAGES PRINCIPAUX (DÉPÔTS GITHUB)
   </text>
-  <text x="24" y="110" fill="#E2E8F0" font-family="monospace" font-size="15" font-weight="700">
-    Rust • TypeScript • Python • React
+  <text x="24" y="110" fill="#E2E8F0" font-family="monospace" font-size="14" font-weight="700">
+    TypeScript (17) • Rust (2) • Kotlin (2)
+  </text>
+  <text x="24" y="134" fill="#94A3B8" font-family="monospace" font-size="13">
+    Dart (2) • Go • Move • JS • Swift
   </text>
 
-  <text x="24" y="142" fill="#94A3B8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13">
-    FOCUS
-  </text>
-  <text x="24" y="168" fill="#38BDF8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" font-weight="700">
-    Projets perso, outils &amp; expérimentations ⚡
+  <text x="24" y="168" fill="#38BDF8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" font-weight="700">
+    27+ dépôts construits ⚡
   </text>
 </svg>

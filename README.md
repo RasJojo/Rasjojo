@@ -6,33 +6,18 @@
 
 <img src="./assets/lol-defeat-game.gif" width="320" alt="LoL Defeat" />
 
-</div>
+<br/><br/>
 
-<table>
-<tr>
-<td width="50%" align="center" valign="middle">
+<img src="./assets/bio-card.svg" width="46%" alt="Présentation Jojo" />
+&nbsp;&nbsp;
+<img src="./assets/kaguya-sama-love-is-war.gif" width="46%" alt="Ishigami chill" />
 
-<img src="./assets/bio-card.svg" width="100%" alt="Présentation Jojo" />
-
-</td>
-<td width="50%" align="center" valign="middle">
-
-<img src="./assets/kaguya-sama-love-is-war.gif" width="100%" alt="Ishigami chill" />
-
-</td>
-</tr>
-<tr>
-<td width="50%" align="center" valign="middle">
+<br/><br/>
 
 <a href="https://dpm.lol/jojorasa-1471">
-  <img src="./assets/lol-card.svg" width="100%" alt="LoL Tracker" />
+  <img src="./assets/lol-card.svg" width="46%" alt="LoL Tracker" />
 </a>
+&nbsp;&nbsp;
+<img src="./assets/dev-card.svg" width="46%" alt="Dev Stats" />
 
-</td>
-<td width="50%" align="center" valign="middle">
-
-<img src="./assets/dev-card.svg" width="100%" alt="Dev Stats" />
-
-</td>
-</tr>
-</table>
+</div>
