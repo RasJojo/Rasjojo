@@ -24,14 +24,14 @@
 <tr>
 <td width="50%" align="center" valign="middle">
 
-<a href="https://dpm.lol/">
+<a href="https://dpm.lol/jojorasa-1471">
   <img src="./assets/lol-card.svg" width="100%" alt="LoL Tracker" />
 </a>
 
 </td>
 <td width="50%" align="center" valign="middle">
 
-<img src="https://github-readme-stats.vercel.app/api?username=RasJojo&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true&hide_border=true&bg_color=0d1117&title_color=38bdf8&icon_color=1d4ed8" width="100%" alt="Dev Stats" />
+<img src="./assets/dev-card.svg" width="100%" alt="Dev Stats" />
 
 </td>
 </tr>
