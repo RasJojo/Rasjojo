@@ -10,15 +10,12 @@
 
 <table>
 <tr>
-<td width="50%" valign="middle">
+<td width="50%" align="center" valign="middle">
 
-Moi c'est **Jojo**.  
-Je bosse sur tous les trucs qui me passent par la tête.  
-Je suis fan **KC 💙**  
-Je suis **Iron** sur LoL.
+<img src="./assets/bio-card.svg" width="100%" alt="Présentation Jojo" />
 
 </td>
-<td width="50%" align="center">
+<td width="50%" align="center" valign="middle">
 
 <img src="./assets/kaguya-sama-love-is-war.gif" width="100%" alt="Ishigami chill" />
 
