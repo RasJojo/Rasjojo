@@ -4,7 +4,7 @@
 
 <br/>
 
-<img src="./assets/lol-defeat-game.gif" width="320" alt="LoL Defeat" />
+<img src="./assets/lol-defeat-game.gif" width="560" alt="LoL Defeat" />
 
 <br/><br/>
 
