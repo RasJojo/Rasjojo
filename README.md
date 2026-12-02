@@ -8,9 +8,11 @@
 
 <br/><br/>
 
-<img src="./assets/bio-card.svg" width="46%" alt="Présentation Jojo" />
-&nbsp;&nbsp;
-<img src="./assets/kaguya-sama-love-is-war.gif" width="46%" alt="Ishigami chill" />
+<img src="./assets/bio-card.svg" width="85%" alt="Présentation Jojo" />
+
+<br/><br/>
+
+<img src="./assets/kaguya-sama-love-is-war.gif" width="85%" alt="Ishigami chill" />
 
 <br/><br/>
 

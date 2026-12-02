@@ -1,40 +1,25 @@
-<svg width="420" height="210" viewBox="0 0 420 210" fill="none" xmlns="http://www.w3.org/2000/svg">
-  <defs>
-    <linearGradient id="kcBorder" x1="0" y1="0" x2="420" y2="210" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#38BDF8"/>
-      <stop offset="50%" stop-color="#1D4ED8"/>
-      <stop offset="100%" stop-color="#0EA5E9"/>
-    </linearGradient>
-    <linearGradient id="bgGrad" x1="0" y1="0" x2="420" y2="210" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#0D1117"/>
-      <stop offset="100%" stop-color="#161B22"/>
-    </linearGradient>
-  </defs>
+<svg width="720" height="210" viewBox="0 0 720 210" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect x="1" y="1" width="718" height="208" rx="12" fill="#09090B" stroke="#27272A" stroke-width="1.5"/>
+  <rect x="24" y="22" width="4" height="22" rx="2" fill="#38BDF8"/>
 
-  <rect x="1.5" y="1.5" width="417" height="207" rx="14" fill="url(#bgGrad)" stroke="url(#kcBorder)" stroke-width="2"/>
-  <rect x="20" y="22" width="4" height="24" rx="2" fill="#38BDF8"/>
-
-  <text x="34" y="40" fill="#F8FAFC" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="20" font-weight="700">
+  <text x="38" y="39" fill="#FAFAFA" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="19" font-weight="700">
     Moi c'est Jojo
   </text>
+  <rect x="610" y="21" width="86" height="22" rx="6" fill="#18181B" stroke="#27272A"/>
+  <text x="653" y="36" text-anchor="middle" fill="#38BDF8" font-family="monospace" font-size="11" font-weight="700">@RasJojo</text>
 
-  <line x1="20" y1="58" x2="400" y2="58" stroke="#30363D" stroke-width="1"/>
+  <line x1="24" y1="56" x2="696" y2="56" stroke="#27272A" stroke-width="1"/>
 
-  <text x="24" y="88" fill="#C9D1D9" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14.5">
-    💡  Je bosse sur tous les trucs qui me passent par la tête
+  <text x="26" y="88" fill="#E4E4E7" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15">
+    🧠  Je lance 15 projets par semaine dès qu'une idée me passe par la tête
   </text>
-
-  <text x="24" y="122" fill="#C9D1D9" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14.5">
-    💙  Je suis fan <tspan fill="#38BDF8" font-weight="700">KC</tspan>
+  <text x="26" y="122" fill="#E4E4E7" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15">
+    💙  Fan <tspan fill="#38BDF8" font-weight="700">KCorp</tspan> même quand ça fait mal au cœur
   </text>
-
-  <text x="24" y="156" fill="#C9D1D9" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14.5">
-    🎮  Je suis <tspan fill="#94A3B8" font-weight="700">Iron</tspan> sur LoL
+  <text x="26" y="156" fill="#E4E4E7" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15">
+    💀  <tspan fill="#A1A1AA" font-weight="700">Iron</tspan> sur LoL — le 0/10 powerspike est ma religion
   </text>
-
-  <rect x="24" y="176" width="84" height="20" rx="10" fill="#1D4ED8" fill-opacity="0.25" stroke="#38BDF8" stroke-opacity="0.5"/>
-  <text x="66" y="190" text-anchor="middle" fill="#38BDF8" font-family="monospace" font-size="11" font-weight="700">#KCORP</text>
-
-  <rect x="116" y="176" width="96" height="20" rx="10" fill="#334155" fill-opacity="0.4" stroke="#64748B" stroke-opacity="0.5"/>
-  <text x="164" y="190" text-anchor="middle" fill="#94A3B8" font-family="monospace" font-size="11" font-weight="700">IRON IV</text>
+  <text x="26" y="188" fill="#71717A" font-family="monospace" font-size="12">
+    « Je code mieux que je ne farm, normalement »
+  </text>
 </svg>
