@@ -4,7 +4,7 @@
 
 <br/>
 
-<img src="./assets/lol-defeat.jpg" width="320" alt="LoL Defeat" />
+<img src="./assets/lol-defeat.gif" width="320" alt="LoL Defeat" />
 
 </div>
 
@@ -20,7 +20,7 @@ Je suis **Iron** sur LoL.
 </td>
 <td width="50%" align="center">
 
-<img src="./assets/ishigami.png" width="100%" alt="Ishigami chill" />
+<img src="./assets/ishigami.gif" width="100%" alt="Ishigami chill" />
 
 </td>
 </tr>
