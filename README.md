@@ -4,7 +4,7 @@
 
 <br/>
 
-<img src="https://media.tenor.com/NEaICSWvNrMAAAAM/league-of-legends.gif" width="320" alt="LoL Defeat" />
+<img src="./assets/lol-defeat.jpg" width="320" alt="LoL Defeat" />
 
 </div>
 
@@ -20,7 +20,7 @@ Je suis **Iron** sur LoL.
 </td>
 <td width="50%" align="center">
 
-<img src="https://media.tenor.com/jbj0wZlaPyMAAAAM/kaguya-shinomiya-kaguya-sama.gif" width="100%" alt="Ishigami chill" />
+<img src="./assets/ishigami.png" width="100%" alt="Ishigami chill" />
 
 </td>
 </tr>
